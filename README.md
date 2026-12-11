@@ -1,39 +1,40 @@
-![HyperOS-System-Sounds · 1.0](cover.svg)
+<p align="center"><img src="cover.svg" width="680" alt="HyperOS System Sounds cover"></p>
 
-# HyperOS-System-Sounds
+# HyperOS System Sounds — Magisk sound replacement template
 
-[Русский](#русский) · [English](#english) · **[Релиз / Release 1.0](https://github.com/mchipta/HyperOS-System-Sounds/releases/tag/v1.0)**
+A guide and empty template for replacing HyperOS sounds with your own audio. No sound files or flashable module are included.
 
-## Русский
+[![GitHub stars](https://img.shields.io/github/stars/mchipta/HyperOS-System-Sounds?style=flat&color=5c70d6)](https://github.com/mchipta/HyperOS-System-Sounds/stargazers)
 
-> Руководство по замене системных звуков HyperOS без чужого аудио.
+**[Open template release](https://github.com/mchipta/HyperOS-System-Sounds/releases/latest)** · Magisk template · [All modules](https://github.com/mchipta/HyperOS-Mod-Atlas)
 
-Личный архив в репозиторий не входит. Используй собственное аудио или звуки, на которые у тебя есть разрешение. Сохраняй исходные имена и пути прошивки: модуль подменяет файлы, не редактируя системный раздел.
+## Install & activate
 
-**Шаблон**
+1. Open the [template guide](SOUND-TEMPLATE.md) and check your ROM’s sound paths.
+2. Add audio you own or may redistribute. Preserve original filenames and directories.
+3. Install only the completed ZIP through **Magisk → Modules → Install from storage** and reboot. Do not flash the empty template or GitHub’s automatic source archives.
 
-Перед сборкой проверь штатные пути на своей прошивке. Пустую заготовку не устанавливай: в ней нет звуков.
+## Compatibility & rollback
 
-Целевая сборка: Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. Другие сборки не подтверждены.
+**Target:** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. Other builds are not confirmed.
 
-Откат: Отключи модуль в Magisk и перезагрузи телефон.
+**Rollback:** Disable this module in Magisk and reboot.
 
-mchipta. Независимый проект, не связан с Xiaomi или Apple.
+<details>
+<summary><strong>Русская версия</strong></summary>
 
----
+Инструкция и пустой шаблон подмены системных звуков HyperOS. Звуков и готового ZIP для установки здесь нет.
 
-## English
+**Установка и активация**
 
-> An asset-free guide to replace HyperOS system sounds.
+1. Открой [инструкцию к шаблону](SOUND-TEMPLATE.md) и проверь пути на своей прошивке.
+2. Добавь свои звуки или аудио с разрешением на распространение, сохранив имена и пути.
+3. Установи только собранный ZIP через **Magisk → Модули → Установить из хранилища** и перезагрузи телефон. Пустую заготовку и архивы GitHub Source code не прошивай.
 
-The personal archive is not included. Supply audio you own or are allowed to redistribute. Preserve the ROM’s original filenames and directory layout; the module overlays files instead of editing the system partition.
+**Совместимость.** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. Другие сборки не подтверждены.
 
-**Template**
+**Откат.** Отключи этот модуль в Magisk и перезагрузи телефон.
 
-Check stock paths on your exact ROM before building a module. Do not install the empty template; it contains no audio.
+</details>
 
-Target: Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. Other builds are not confirmed.
-
-Rollback: Disable the module in Magisk and reboot.
-
-mchipta. Independent project, not affiliated with Xiaomi or Apple.
+[Changelog](CHANGELOG.md)
