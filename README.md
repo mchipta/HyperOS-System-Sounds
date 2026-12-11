@@ -8,6 +8,12 @@ A guide and empty template for replacing HyperOS sounds with your own audio. No 
 
 **[Open template release](https://github.com/mchipta/HyperOS-System-Sounds/releases/latest)** · Magisk template · [All modules](https://github.com/mchipta/HyperOS-Mod-Atlas)
 
+## How it works
+
+<p align="center"><img src="preview.svg" width="700" alt="SYSTEM SOUNDS illustrative preview, not a device screenshot"></p>
+
+*Illustration of the feature, not a screenshot from a device.*
+
 ## Install & activate
 
 1. Open the [template guide](SOUND-TEMPLATE.md) and check your ROM’s sound paths.
@@ -38,3 +44,7 @@ A guide and empty template for replacing HyperOS sounds with your own audio. No 
 </details>
 
 [Changelog](CHANGELOG.md)
+
+## More modules
+
+[Torch Hold](https://github.com/mchipta/HyperOS-Torch-Hold) · [Charge Ring](https://github.com/mchipta/HyperOS-Charge-Ring) · **[Full module catalog](https://github.com/mchipta/HyperOS-Mod-Atlas)**
