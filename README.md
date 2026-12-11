@@ -1,6 +1,10 @@
+# HyperOS System Sounds — Magisk sound replacement template
+
+**[English](#english) · [Русская версия](#русская-версия)**
+
 <p align="center"><img src="cover.svg" width="680" alt="HyperOS System Sounds cover"></p>
 
-# HyperOS System Sounds — Magisk sound replacement template
+## English
 
 A guide and empty template for replacing HyperOS sounds with your own audio. No sound files or flashable module are included.
 
@@ -26,8 +30,9 @@ A guide and empty template for replacing HyperOS sounds with your own audio. No 
 
 **Rollback:** Disable this module in Magisk and reboot.
 
-<details>
-<summary><strong>Русская версия</strong></summary>
+---
+
+## Русская версия
 
 Инструкция и пустой шаблон подмены системных звуков HyperOS. Звуков и готового ZIP для установки здесь нет.
 
@@ -40,8 +45,6 @@ A guide and empty template for replacing HyperOS sounds with your own audio. No 
 **Совместимость.** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. Другие сборки не подтверждены.
 
 **Откат.** Отключи этот модуль в Magisk и перезагрузи телефон.
-
-</details>
 
 [Changelog](CHANGELOG.md)
 
