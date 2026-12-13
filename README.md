@@ -4,7 +4,7 @@
 
 **[English](#english) · [Русская версия](#русская-версия)**
 
-<p align="center"><img src="cover.svg" width="680" alt="HyperOS System Sounds cover"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/mchipta/HyperOS-Lab/main/covers/iphone-sounds.jpg" width="680" alt="HyperOS System Sounds cover"></p>
 
 ## English
 
@@ -12,7 +12,7 @@ A guide and empty template for replacing HyperOS sounds with your own audio. No 
 
 [![GitHub stars](https://img.shields.io/github/stars/mchipta/HyperOS-System-Sounds?style=flat&color=5c70d6)](https://github.com/mchipta/HyperOS-System-Sounds/stargazers)
 
-**[Open template release](https://github.com/mchipta/HyperOS-System-Sounds/releases/latest)** · Magisk template · [All modules](https://github.com/mchipta/HyperOS-Mod-Atlas)
+**[Open template release](https://github.com/mchipta/HyperOS-System-Sounds/releases/latest)** · Magisk template · [All modules](https://github.com/mchipta/HyperOS-Lab)
 
 ## How it works
 
@@ -48,6 +48,6 @@ A guide and empty template for replacing HyperOS sounds with your own audio. No 
 
 ## More modules
 
-[Torch Hold](https://github.com/mchipta/HyperOS-Torch-Hold) · [Charge Ring](https://github.com/mchipta/HyperOS-Charge-Ring) · **[Full module catalog](https://github.com/mchipta/HyperOS-Mod-Atlas)**
+[Torch Hold](https://github.com/mchipta/HyperOS-Torch-Hold) · [Charge Ring](https://github.com/mchipta/HyperOS-Charge-Ring) · **[Full module catalog](https://github.com/mchipta/HyperOS-Lab)**
 
 **Firmware reference / Прошивка для примера:** Redmi Note 14 Pro 4G, HyperOS Global `OS4.0.2.0.XOFMIXM`.
