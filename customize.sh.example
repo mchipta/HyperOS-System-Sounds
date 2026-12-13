@@ -1,0 +1,23 @@
+#!/system/bin/sh
+# Rename to customize.sh only after adding your own audio under system/.
+missing_audio() {
+    ui_print "No audio payload. Add your own files before packaging."
+    abort "В шаблоне нет звуков. Добавьте свои файлы перед сборкой."
+}
+[ -d "$MODPATH/system" ] || missing_audio
+find "$MODPATH/system" -type f \( -iname '*.ogg' -o -iname '*.wav' -o -iname '*.mp3' -o -iname '*.aac' -o -iname '*.flac' -o -iname '*.m4a' -o -iname '*.opus' -o -iname '*.amr' \) | grep -q . || missing_audio
+
+ui_print "HyperOS System Sounds · mchipta"
+ui_print "ENGLISH"
+ui_print "Installs the audio files you added. Reboot after installation."
+ui_print "To roll back, disable the module in Magisk and reboot."
+ui_print "Follow the channel for project updates."
+ui_print " "
+ui_print "РУССКИЙ"
+ui_print "Устанавливаются ваши звуки. После установки перезагрузите телефон."
+ui_print "Для отката отключите модуль в Magisk и перезагрузите телефон."
+ui_print "Подпишитесь на канал, чтобы получать обновления."
+ui_print " "
+ui_print "Channel / Канал: https://t.me/hyperoslab_mods"
+ui_print "Chat / Чат: https://t.me/hyperoslab_chat"
+ui_print "GitHub: https://github.com/mchipta/HyperOS-System-Sounds"
